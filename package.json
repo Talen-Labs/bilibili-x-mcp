@@ -1,0 +1,33 @@
+{
+  "name": "bilibili-x-mcp",
+  "version": "0.1.0",
+  "description": "Free CLI and MCP tools for public Bilibili videos, trending videos and X posts. No API key required.",
+  "type": "module",
+  "bin": {
+    "bilibili-x-mcp": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Talen-Labs/bilibili-x-mcp.git"
+  },
+  "files": [
+    "cli.mjs",
+    "client.mjs",
+    "server.mjs",
+    "README.md",
+    "README.en.md",
+    "NOTICE"
+  ],
+  "author": "Talen-Labs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.0.0"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}
