@@ -12,6 +12,16 @@
 | 现在 B 站有什么热门视频？ | `bilibili_popular` | 当前榜单一页，最多 10 条，包括视频标题、链接及公开指标 |
 | 这条 X 帖子写了什么？ | `x_post` | 公开正文、作者、互动数据，以及来源提供的图片或视频链接 |
 
+## 直接在网页里查询
+
+TalenLabs 提供与上表对应的三个查询入口，无需安装 Node.js 或配置 MCP。
+
+- [B 站视频详情](https://api.talenlabs.com/api-hub/tools/bilibili-public-video)　粘贴视频链接或 BV 号，查看 UP 主和公开互动数。
+- [B 站当前热门榜](https://api.talenlabs.com/api-hub/tools/bilibili-public-popular)　按页查看热门视频和原链接。
+- [X 公开帖子](https://api.talenlabs.com/api-hub/tools/x-public-post)　粘贴帖子链接，查看正文、作者和公开互动数。
+
+需要核对评论原话或字幕时，可另用[评论导出](https://api.talenlabs.com/api-hub/comment-export)或[B 站字幕提取](https://api.talenlabs.com/api-hub/video-to-text)。这两项网页工具单独计费，使用前请查看页面提示。
+
 ## 先跑一个真实例子
 
 需要 Node.js 22 或更新版本。下载仓库后，在项目目录运行。下面的命令不需要安装依赖。

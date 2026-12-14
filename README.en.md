@@ -1,8 +1,14 @@
-# Bilibili & X MCP by Talen Labs
+# Bilibili & X MCP by TalenLabs
 
 Look up a public Bilibili video, browse one page of its popular chart, or read a public X post from an AI agent. No account or API key is required. [中文说明](README.md)
 
 **Free limits:** Six queries per public IP per rolling minute, pooled across all three tools. The anonymous service-wide limit is sixty per minute. For a higher limit, [contact the author](https://jjr.youbanghulian.com.cn/api-hub/enterprise) with your use case and expected queries per minute. Higher limits and commercial permission are arranged separately.
+
+## Look up a post in your browser
+
+TalenLabs offers the same three lookups on the web. Open [Bilibili video details](https://api.talenlabs.com/api-hub/tools/bilibili-public-video) with a link or BV ID, browse the [Bilibili popular chart](https://api.talenlabs.com/api-hub/tools/bilibili-public-popular), or paste a link into [public X post lookup](https://api.talenlabs.com/api-hub/tools/x-public-post). No Node.js or MCP setup is needed.
+
+For the text behind a comment count, use [comment export](https://api.talenlabs.com/api-hub/comment-export). For existing public subtitles, use [Bilibili subtitle extraction](https://api.talenlabs.com/api-hub/video-to-text). These two web tools are billed separately.
 
 ## Try it
 
