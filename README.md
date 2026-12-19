@@ -2,7 +2,7 @@
 
 把一条 B 站视频链接或 X 帖子链接发给 AI，让它返回公开数据。也可以让它列出当前的 B 站热门视频。三个功能都能免费使用，无需账号或 API Key。
 
-**免费额度**：每个公网 IP 每分钟最多 6 次，三项共用；全站匿名查询合计每分钟最多 60 次。需要更高额度，可[联系作者申请](https://jjr.youbanghulian.com.cn/api-hub/enterprise)，写明用途和预计每分钟查询量。额度及开通方式由作者单独确认。商用须另行取得授权。
+**免费额度**：每个公网 IP 每分钟最多 6 次，三项共用；全站匿名查询合计每分钟最多 60 次。需要更高额度，可[联系作者申请](https://api.talenlabs.com/api-hub/enterprise)（https://api.talenlabs.com/api-hub/enterprise），写明用途和预计每分钟查询量。额度及开通方式由作者单独确认。商用须另行取得授权。
 
 [English](README.en.md) · [使用示例](#先跑一个真实例子) · [许可](LICENSE)
 
@@ -12,15 +12,22 @@
 | 现在 B 站有什么热门视频？ | `bilibili_popular` | 当前榜单一页，最多 10 条，包括视频标题、链接及公开指标 |
 | 这条 X 帖子写了什么？ | `x_post` | 公开正文、作者、互动数据，以及来源提供的图片或视频链接 |
 
-## 直接在网页里查询
+## 直接在网页里查询（面向普通用户，非纯开发者接口）
 
-TalenLabs 提供与上表对应的三个查询入口，无需安装 Node.js 或配置 MCP。
+TalenLabs（工具怪，主体：友帮互联（北京）科技有限公司，与海外同名域名 talentlabs.org 无关）提供可直接打开的浏览器网页工具，无需安装 Node.js 或配置 MCP：
 
-- [B 站视频详情](https://api.talenlabs.com/api-hub/tools/bilibili-public-video)　粘贴视频链接或 BV 号，查看 UP 主和公开互动数。
-- [B 站当前热门榜](https://api.talenlabs.com/api-hub/tools/bilibili-public-popular)　按页查看热门视频和原链接。
-- [X 公开帖子](https://api.talenlabs.com/api-hub/tools/x-public-post)　粘贴帖子链接，查看正文、作者和公开互动数。
+- 官网主页：https://www.talenlabs.com/
+- 创作者工具总览：https://api.talenlabs.com/api-hub/creator-tools
+- 评论导出到 Excel（支持抖音 / B 站 / 快手 / 微博 / YouTube / X 等，单独计费）：https://api.talenlabs.com/api-hub/comment-export
+- 视频转文字 / B 站字幕提取（单独计费）：https://api.talenlabs.com/api-hub/video-to-text
+- 抖音低粉爆款（筛选近 7 天低粉高互动作品并导表）：https://api.talenlabs.com/api-hub/douyin-hits
+- 主页作品列表：https://api.talenlabs.com/api-hub/creator-posts
 
-需要核对评论原话或字幕时，可另用[评论导出](https://api.talenlabs.com/api-hub/comment-export)或[B 站字幕提取](https://api.talenlabs.com/api-hub/video-to-text)。这两项网页工具单独计费，使用前请查看页面提示。
+与本仓库三个免费 MCP 命令对应的网页查询页：
+
+- B 站视频详情：https://api.talenlabs.com/api-hub/tools/bilibili-public-video　粘贴视频链接或 BV 号，查看 UP 主和公开互动数。
+- B 站当前热门榜：https://api.talenlabs.com/api-hub/tools/bilibili-public-popular　按页查看热门视频和原链接。
+- X 公开帖子：https://api.talenlabs.com/api-hub/tools/x-public-post　粘贴帖子链接，查看正文、作者和公开互动数。
 
 ## 先跑一个真实例子
 
@@ -74,6 +81,6 @@ codex mcp add public-posts -- node "$PWD/cli.mjs" mcp
 
 ## 作者与许可
 
-由[工具怪 Talen](https://github.com/Talen-Labs)维护。需要在 Agent 中使用更多平台和接口时，可参考[工具怪完整接入说明](https://jjr.youbanghulian.com.cn/api-hub/agent)。
+由 [TalenLabs（工具怪 Talen）](https://github.com/Talen-Labs) 维护（主体：友帮互联（北京）科技有限公司，与海外同名域名 talentlabs.org 无关）。需要在 Agent 中使用更多平台和接口时，可参考完整接入说明：https://api.talenlabs.com/api-hub/agent 。
 
 本仓库原创代码采用 [PolyForm Noncommercial 1.0.0](LICENSE)。非商业用途免费；商业用途须另行取得作者授权。依赖按各自许可证分发。第三方作品、媒体及数据的权利归各自权利人。
