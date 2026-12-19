@@ -1,6 +1,7 @@
 {
   "name": "bilibili-x-mcp",
   "version": "0.1.0",
+  "homepage": "https://www.talenlabs.com/",
   "description": "Free CLI and MCP tools for public Bilibili videos, trending videos and X posts. No API key required.",
   "type": "module",
   "bin": {
