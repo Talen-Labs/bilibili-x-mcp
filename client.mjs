@@ -36,7 +36,7 @@ export async function lookup(tool, value, fetcher = fetch) {
     if (response.status === 429) {
       const delay = Number(response.headers.get('Retry-After'));
       const seconds = Number.isInteger(delay) && delay > 0 ? delay : 60;
-      throw new LookupError('免费查询三项合计每个公网 IP 每分钟 6 次，全站匿名查询每分钟 60 次。请在 ' + seconds + ' 秒后重试。提高额度可联系作者：https://jjr.youbanghulian.com.cn/api-hub/enterprise', seconds);
+      throw new LookupError('免费查询三项合计每个公网 IP 每分钟 6 次，全站匿名查询每分钟 60 次。请在 ' + seconds + ' 秒后重试。提高额度可联系作者：https://api.talenlabs.com/api-hub/enterprise', seconds);
     }
     const data = await response.json().catch(() => ({}));
     if (!response.ok) throw new LookupError(data.error?.message || 'Request failed (HTTP ' + response.status + ').');
