@@ -1,5 +1,7 @@
 # Bilibili & X MCP · 工具怪 Talen
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-talen-labs-bilibili-x-mcp-f2905d09/badge.svg)](https://www.tensorblock.co/mcp/servers/github-talen-labs-bilibili-x-mcp-f2905d09)
+
 把一条 B 站视频链接或 X 帖子链接发给 AI，让它返回公开数据。也可以让它列出当前的 B 站热门视频。三个功能都能免费使用，无需账号或 API Key。
 
 **免费额度**：每个公网 IP 每分钟最多 6 次，三项共用；全站匿名查询合计每分钟最多 60 次。需要更高额度，可[联系作者申请](https://api.talenlabs.com/api-hub/enterprise)（https://api.talenlabs.com/api-hub/enterprise），写明用途和预计每分钟查询量。额度及开通方式由作者单独确认。商用须另行取得授权。
