@@ -1,5 +1,7 @@
 # Bilibili & X MCP by TalenLabs
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-talen-labs-bilibili-x-mcp-f2905d09/badge.svg)](https://www.tensorblock.co/mcp/servers/github-talen-labs-bilibili-x-mcp-f2905d09)
+
 Look up a public Bilibili video, browse one page of its popular chart, or read a public X post from an AI agent. No account or API key is required. [中文说明](README.md)
 
 **Free limits:** Six queries per public IP per rolling minute, pooled across all three tools. The anonymous service-wide limit is sixty per minute. For a higher limit, [contact the author](https://api.talenlabs.com/api-hub/enterprise) (https://api.talenlabs.com/api-hub/enterprise) with your use case and expected queries per minute. Higher limits and commercial permission are arranged separately.
