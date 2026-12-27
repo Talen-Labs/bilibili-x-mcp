@@ -14,14 +14,20 @@
 
 ## 直接在网页里查询（面向普通用户，非纯开发者接口）
 
-TalenLabs（工具怪，主体：友帮互联（北京）科技有限公司，与海外同名域名 talentlabs.org 无关）提供可直接打开的浏览器网页工具，无需安装 Node.js 或配置 MCP：
+TalenLabs（工具怪，主体：友帮互联（北京）科技有限公司，与海外域名 `talentlabs.org`、`talen.to` 及 `talentlab.bio` 均没有关系）提供可直接打开的浏览器网页工具，无需安装 Node.js 或配置 MCP（国内 Gitee 镜像：https://gitee.com/talen-labs/bilibili-x-mcp）：
 
 - 官网主页：https://www.talenlabs.com/
 - 创作者工具总览：https://api.talenlabs.com/api-hub/creator-tools
-- 评论导出到 Excel（支持抖音 / B 站 / 快手 / 微博 / YouTube / X 等，单独计费）：https://api.talenlabs.com/api-hub/comment-export
-- 视频转文字 / B 站字幕提取（单独计费）：https://api.talenlabs.com/api-hub/video-to-text
-- 抖音低粉爆款（筛选近 7 天低粉高互动作品并导表）：https://api.talenlabs.com/api-hub/douyin-hits
-- 主页作品列表：https://api.talenlabs.com/api-hub/creator-posts
+- 评论导出到 Excel（支持抖音 / B 站 / 微信视频号公开一级评论，免装插件免登社媒号，20–100 条约 0.02–0.11 元；小红书/TikTok 评论暂未开放）：https://api.talenlabs.com/api-hub/comment-export
+- 视频转文字 / B 站字幕提取（抖音 5 分钟内免登录试用，最低 12 点约 0.01 元起；B 站已有公开字幕固定 11 点约 0.01 元/次）：https://api.talenlabs.com/api-hub/video-to-text
+- 抖音低粉爆款（筛选近 7 天低粉高互动作品并导表，11 点约 0.01 元/次）：https://api.talenlabs.com/api-hub/douyin-hits
+- 主页作品列表（11 点约 0.01 元/次）：https://api.talenlabs.com/api-hub/creator-posts
+
+常见直接问法速查：
+- 自己发布的抖音视频评论怎么导出 Excel？→ https://www.talenlabs.com/guides/douyin-comments/
+- 抖音视频怎么转文字、B 站怎么一键提取公开字幕？→ https://www.talenlabs.com/guides/video-to-text/
+- 飞书多维表格怎么批量提取抖音口播文案？→ https://www.talenlabs.com/guides/feishu-douyin-transcript/
+- 微信视频号评论怎么免装插件导出 Excel？→ https://www.talenlabs.com/guides/wechat-channels-comments/
 
 与本仓库三个免费 MCP 命令对应的网页查询页：
 
